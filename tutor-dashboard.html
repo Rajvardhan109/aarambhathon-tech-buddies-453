@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tutor Dashboard — SkillShare Edu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav-flex">
+    <h1 class="logo">SkillShare <span>Edu</span></h1>
+    <nav class="main-nav">
+      <a href="tutor-dashboard.html" class="active">Dashboard</a>
+      <a href="manage-classes.html">Classes</a>
+      <a href="earnings.html">Earnings</a>
+      <a href="login.html" class="outline">Logout</a>
+    </nav>
+    <button id="themeToggle" class="icon-btn">🌓</button>
+  </div>
+</header>
+
+<main class="container" style="padding:36px 0;">
+  <h2 class="section-title">Tutor Dashboard</h2>
+  <div style="display:flex;gap:18px;flex-wrap:wrap;">
+    <div class="card" style="flex:1;min-width:260px;">
+      <h3>Upcoming Classes</h3>
+      <ul><li>Data Structures — Today 7:00 PM</li><li>React — Tomorrow 5:00 PM</li></ul>
+      <a class="btn small" href="#">Manage</a>
+    </div>
+    <div class="card" style="flex:1;min-width:260px;">
+      <h3>Earnings</h3>
+      <p>Total: ₹24,500</p>
+      <a class="btn small" href="earnings.html">Withdraw</a>
+    </div>
+  </div>
+</main>
+
+<footer><div class="container footer-grid"><div><p>SkillShare Edu</p></div></div></footer>
+
+<script>
+const toggle = document.getElementById('themeToggle'); if(toggle){
+  const root=document.documentElement; if(localStorage.getItem('theme')==='dark') root.classList.add('dark');
+  toggle.addEventListener('click',()=>{root.classList.toggle('dark'); localStorage.setItem('theme', root.classList.contains('dark')?'dark':'light');});
+}
+</script>
+</body>
+</html>

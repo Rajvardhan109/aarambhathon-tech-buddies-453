@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Dashboard — SkillShare Edu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav-flex">
+    <h1 class="logo">SkillShare <span>Edu</span></h1>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="tutors.html">Tutors</a>
+      <a href="courses.html">Courses</a>
+      <a href="student-dashboard.html" class="active">Dashboard</a>
+      <a href="login.html" class="outline">Logout</a>
+    </nav>
+    <button id="themeToggle" class="icon-btn">🌓</button>
+  </div>
+</header>
+
+<main class="container" style="padding:36px 0;">
+  <h2 class="section-title">Welcome back, Student</h2>
+
+  <div style="display:flex;gap:20px;flex-wrap:wrap;">
+    <div style="flex:1;min-width:280px;">
+      <div class="card">
+        <h3>Your Next Session</h3>
+        <p>React with Neha — Tomorrow 5:00 PM</p>
+        <a class="btn small" href="#">Join</a>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <h3>Progress</h3>
+        <p>Courses completed: <strong>2</strong></p>
+        <p>Ongoing: <strong>3</strong></p>
+      </div>
+    </div>
+
+    <div style="flex:1;min-width:320px;">
+      <div class="card">
+        <h3>Enrolled Courses</h3>
+        <ul>
+          <li>Full-Stack Web Development</li>
+          <li>AI & Machine Learning</li>
+          <li>UI/UX Designing</li>
+        </ul>
+        <a class="btn small" href="my-courses.html">Open My Courses</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer><div class="container footer-grid"><div><p>SkillShare Edu</p></div></div></footer>
+
+<script>
+const toggle = document.getElementById('themeToggle'); if(toggle){
+  const root=document.documentElement; if(localStorage.getItem('theme')==='dark') root.classList.add('dark');
+  toggle.addEventListener('click',()=>{root.classList.toggle('dark'); localStorage.setItem('theme', root.classList.contains('dark')?'dark':'light');});
+}
+</script>
+</body>
+</html>
